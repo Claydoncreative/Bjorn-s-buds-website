@@ -32,4 +32,8 @@ Set `business.logo`, `business.louisePhoto`, and `business.bjornPhoto` to local 
 
 ## Publication gates
 
-Before publishing: confirm contact routes, service area, services/prices, Louise’s biography, photo permissions and privacy contact. Complete privacy notice with selected hosting provider, correspondence providers and retention period. Test actual configured email, telephone and WhatsApp links. Review layout on Android/iPhone and desktop. See DEPLOYMENT.md. Production deployment and DNS changes require owner approval.
+Before publishing: confirm contact routes, service area, services/prices, Louise’s biography, photo permissions and privacy contact. Complete privacy notice with selected hosting provider, correspondence providers and retention period. Test actual configured email, telephone and WhatsApp links. Review layout on Android/iPhone and desktop. See DEPLOYMENT.md. Automatic deployment to the temporary Cloudflare workers.dev address is approved for testing. Custom-domain connection, DNS changes and official launch require separate approval.
+
+## Cloudflare Workers
+
+Permanent configuration: `wrangler.jsonc` (Worker `bjorns-buds`). Run `npm run deploy:check` after building for a no-upload validation, and `npm run preview:cloudflare` for a local Cloudflare runtime preview. See DEPLOYMENT.md for exact dashboard settings and approval boundaries.
